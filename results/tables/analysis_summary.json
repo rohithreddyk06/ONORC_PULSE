@@ -1,0 +1,128 @@
+{
+  "source": "Rajya Sabha Unstarred Question No. 1507, answer date 2023-12-15, Annexure-I",
+  "source_url": "https://sansad.in/getFile/annex/262/AU1507.pdf?source=pqars",
+  "period_start": "2022-10",
+  "period_end": "2023-09",
+  "months": 12,
+  "states_expected": 36,
+  "balanced_panel_states": 13,
+  "complete_panel_rows": 156,
+  "source_expected_cells": 432,
+  "numeric_cells": 297,
+  "missing_cells": 135,
+  "dash_cells": 115,
+  "blank_cells": 20,
+  "missing_share": 0.3125,
+  "selected_model_by_validation_rmse": "Naive last value",
+  "validation_model_metrics": [
+    {
+      "model": "Naive last value",
+      "MAE": 1619.6153846153845,
+      "RMSE": 4006.753270321342,
+      "WAPE_pct": 7.445269928606033,
+      "n_forecasts": 26
+    },
+    {
+      "model": "Random forest",
+      "MAE": 3575.6635525254223,
+      "RMSE": 10005.114974010983,
+      "WAPE_pct": 16.437100175330887,
+      "n_forecasts": 26
+    },
+    {
+      "model": "Linear regression",
+      "MAE": 6990.512492061438,
+      "RMSE": 23745.01382901731,
+      "WAPE_pct": 32.1349457019695,
+      "n_forecasts": 26
+    }
+  ],
+  "test_model_metrics": [
+    {
+      "split": "test",
+      "model": "Linear regression",
+      "MAE": 11857.174299682494,
+      "RMSE": 37980.84621063058,
+      "WAPE_pct": 34.21399070330356,
+      "n_forecasts": 39
+    },
+    {
+      "split": "test",
+      "model": "Naive last value",
+      "MAE": 5254.205128205128,
+      "RMSE": 19030.03349364448,
+      "WAPE_pct": 15.16105952954355,
+      "n_forecasts": 39
+    },
+    {
+      "split": "test",
+      "model": "Random forest",
+      "MAE": 8573.108933905696,
+      "RMSE": 27515.98543730483,
+      "WAPE_pct": 24.737788443483755,
+      "n_forecasts": 39
+    }
+  ],
+  "pps_alert_metrics": [
+    {
+      "ranking": "Forecast-only",
+      "mean_precision_at_3": 0.3333333333333333,
+      "mean_recall_at_3": 0.25,
+      "mean_hit_rate_at_3": 0.6666666666666666,
+      "mean_spearman": 0.9725274725274725
+    },
+    {
+      "ranking": "PPS",
+      "mean_precision_at_3": 0.7777777777777777,
+      "mean_recall_at_3": 0.5833333333333334,
+      "mean_hit_rate_at_3": 1.0,
+      "mean_spearman": 0.525260986113319
+    }
+  ],
+  "surge_definition": "Actual next-month State/UT count above that State/UT's 75th percentile computed on target observations Nov-2022 through Apr-2023; frozen for test.",
+  "PPS_definition": "Equal-weight mean of within-target-month percentile ranks for selected-model forecast level, recent log growth, 3-observation coefficient of variation, and forecast exceedance over recent 3-month maximum.",
+  "balanced_panel_top5": [
+    {
+      "state_ut": "Dadra and Nagar Haveli and Daman and Diu",
+      "mean_monthly": 5851.666666666667,
+      "total_12m": 70220.0,
+      "std_monthly": 1470.8948008445454,
+      "cv_12m": 0.25136339518847256,
+      "share_of_balanced_panel_pct": 1.5004901914695572
+    },
+    {
+      "state_ut": "Delhi",
+      "mean_monthly": 302734.5833333333,
+      "total_12m": 3632815.0,
+      "std_monthly": 58522.75460095272,
+      "cv_12m": 0.19331374022939035,
+      "share_of_balanced_panel_pct": 77.6275032031256
+    },
+    {
+      "state_ut": "Goa",
+      "mean_monthly": 602.75,
+      "total_12m": 7233.0,
+      "std_monthly": 174.67274596175037,
+      "cv_12m": 0.28979302523724654,
+      "share_of_balanced_panel_pct": 0.154557754982901
+    },
+    {
+      "state_ut": "Gujarat",
+      "mean_monthly": 12999.583333333334,
+      "total_12m": 155995.0,
+      "std_monthly": 4719.437764247564,
+      "cv_12m": 0.36304531024052544,
+      "share_of_balanced_panel_pct": 3.333366098238302
+    },
+    {
+      "state_ut": "Haryana",
+      "mean_monthly": 53653.083333333336,
+      "total_12m": 643837.0,
+      "std_monthly": 11332.283244689872,
+      "cv_12m": 0.21121401680282192,
+      "share_of_balanced_panel_pct": 13.7577770351066
+    }
+  ],
+  "delhi_share_of_test_actual_pct": 79.5263472925411,
+  "delhi_share_of_selected_model_test_absolute_error_pct": 81.9719492079604
+}

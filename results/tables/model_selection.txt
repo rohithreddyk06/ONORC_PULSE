@@ -1,0 +1,6 @@
+Selected from validation RMSE only: Naive last value
+
+            model         MAE         RMSE  WAPE_pct  n_forecasts
+ Naive last value 1619.615385  4006.753270  7.445270           26
+    Random forest 3575.663553 10005.114974 16.437100           26
+Linear regression 6990.512492 23745.013829 32.134946           26
