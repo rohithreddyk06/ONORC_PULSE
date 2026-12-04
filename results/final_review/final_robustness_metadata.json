@@ -1,0 +1,71 @@
+{
+  "selected_model_full_panel": "Naive last value",
+  "selected_model_leave_delhi_out": "Random forest",
+  "n_complete_states": 13,
+  "test_months": [
+    "2023-07",
+    "2023-08",
+    "2023-09"
+  ],
+  "ranking_methods": [
+    "Forecast-only",
+    "Prior-exceedance",
+    "Growth-only",
+    "State-relative z-forecast",
+    "PPS"
+  ],
+  "top_k": 3,
+  "full_panel_state_normalised_error_summary": [
+    {
+      "model": "Linear regression",
+      "macro_state_normalised_mae_pct": 49.81964287563481,
+      "macro_state_wape_pct": 29.024484373772218,
+      "macro_state_mae": 11857.174299682494,
+      "n_states": 13
+    },
+    {
+      "model": "Naive last value",
+      "macro_state_normalised_mae_pct": 40.90551742850125,
+      "macro_state_wape_pct": 23.903960307111,
+      "macro_state_mae": 5254.205128205129,
+      "n_states": 13
+    },
+    {
+      "model": "Random forest",
+      "macro_state_normalised_mae_pct": 41.58003248829831,
+      "macro_state_wape_pct": 27.947987008069013,
+      "macro_state_mae": 8573.10893390568,
+      "n_states": 13
+    }
+  ],
+  "leave_delhi_out_state_normalised_error_summary": [
+    {
+      "model": "Linear regression",
+      "macro_state_normalised_mae_pct": 49.144566648068086,
+      "macro_state_wape_pct": 27.55534314276166,
+      "macro_state_mae": 1672.3439445581052,
+      "n_states": 12
+    },
+    {
+      "model": "Naive last value",
+      "macro_state_normalised_mae_pct": 42.76659119731019,
+      "macro_state_wape_pct": 24.593682507954444,
+      "macro_state_mae": 1026.1666666666667,
+      "n_states": 12
+    },
+    {
+      "model": "Random forest",
+      "macro_state_normalised_mae_pct": 42.39521998553666,
+      "macro_state_wape_pct": 28.132661896245356,
+      "macro_state_mae": 1367.1848058509877,
+      "n_states": 12
+    }
+  ],
+  "surge_threshold": "Per-State/UT 75th percentile of initial training target observations through Apr-2023; frozen before test.",
+  "prior_exceedance": "Count among the latest up-to-three observed pre-forecast months exceeding the frozen State-specific threshold.",
+  "growth_only": "One-month log growth at the forecast origin.",
+  "state_relative": "Z-score of log1p selected forecast relative to the State/UT's initial training target log-count mean and SD.",
+  "pps": "Equal-weight mean of within-test-month percentile ranks of selected forecast, one-month log growth, up-to-three-month CV, and forecast deviation from recent up-to-three-month maximum.",
+  "state_normalised_error": "Macro average across States/UTs of each State's test MAE divided by that State's mean initial-training target count; also reports macro State WAPE.",
+  "caveat": "Three test months; rankings are exploratory and repeated States across months are not independent units."
+}

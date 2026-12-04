@@ -1,0 +1,2 @@
+panel,selected_model,macro_state_normalised_mae_pct,macro_state_wape_pct,macro_state_mae,states
+all_13_complete_states,Naive last value,40.90551742850125,23.903960307111,5254.205128205129,13

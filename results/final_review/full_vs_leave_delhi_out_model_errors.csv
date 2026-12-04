@@ -1,0 +1,7 @@
+model,MAE,RMSE,panel
+Linear regression,11857.174299682494,37980.84621063058,13 complete States/UTs
+Naive last value,5254.205128205128,19030.03349364448,13 complete States/UTs
+Random forest,8573.108933905696,27515.98543730483,13 complete States/UTs
+Naive last value,1026.1666666666667,1972.2730400338703,12 States/UTs (Delhi excluded)
+Random forest,1367.184805850988,2643.79109429723,12 States/UTs (Delhi excluded)
+Linear regression,1672.343944558105,3490.3966174810785,12 States/UTs (Delhi excluded)

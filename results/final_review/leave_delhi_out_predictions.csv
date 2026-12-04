@@ -1,0 +1,109 @@
+model,state_ut,origin_month,target_month,actual,prediction
+Naive last value,Dadra and Nagar Haveli and Daman and Diu,2023-06,2023-07,5502.0,4639.0
+Naive last value,Goa,2023-06,2023-07,648.0,498.0
+Naive last value,Gujarat,2023-06,2023-07,8607.0,8145.0
+Naive last value,Haryana,2023-06,2023-07,49393.0,45959.0
+Naive last value,Jammu and Kashmir,2023-06,2023-07,9978.0,3807.0
+Naive last value,Jharkhand,2023-06,2023-07,1172.0,995.0
+Naive last value,Kerala,2023-06,2023-07,1156.0,782.0
+Naive last value,Madhya Pradesh,2023-06,2023-07,2562.0,1591.0
+Naive last value,Odisha,2023-06,2023-07,102.0,81.0
+Naive last value,Sikkim,2023-06,2023-07,73.0,71.0
+Naive last value,Tamil Nadu,2023-06,2023-07,381.0,405.0
+Naive last value,Uttarakhand,2023-06,2023-07,7346.0,6616.0
+Linear regression,Dadra and Nagar Haveli and Daman and Diu,2023-06,2023-07,5502.0,4455.765489665925
+Linear regression,Goa,2023-06,2023-07,648.0,501.65152044545545
+Linear regression,Gujarat,2023-06,2023-07,8607.0,9611.522421687254
+Linear regression,Haryana,2023-06,2023-07,49393.0,38721.1540043553
+Linear regression,Jammu and Kashmir,2023-06,2023-07,9978.0,1603.8032580449067
+Linear regression,Jharkhand,2023-06,2023-07,1172.0,959.4740189189957
+Linear regression,Kerala,2023-06,2023-07,1156.0,1015.0948300406075
+Linear regression,Madhya Pradesh,2023-06,2023-07,2562.0,1626.0204873106427
+Linear regression,Odisha,2023-06,2023-07,102.0,45.98434870451506
+Linear regression,Sikkim,2023-06,2023-07,73.0,54.60742395962893
+Linear regression,Tamil Nadu,2023-06,2023-07,381.0,232.24611591963236
+Linear regression,Uttarakhand,2023-06,2023-07,7346.0,4496.768038059744
+Random forest,Dadra and Nagar Haveli and Daman and Diu,2023-06,2023-07,5502.0,4921.549757298354
+Random forest,Goa,2023-06,2023-07,648.0,392.4575273535216
+Random forest,Gujarat,2023-06,2023-07,8607.0,6896.68882274738
+Random forest,Haryana,2023-06,2023-07,49393.0,43356.570414703085
+Random forest,Jammu and Kashmir,2023-06,2023-07,9978.0,3644.9014918818075
+Random forest,Jharkhand,2023-06,2023-07,1172.0,922.717289140483
+Random forest,Kerala,2023-06,2023-07,1156.0,540.4299606445758
+Random forest,Madhya Pradesh,2023-06,2023-07,2562.0,1638.7228181148253
+Random forest,Odisha,2023-06,2023-07,102.0,61.928841378944696
+Random forest,Sikkim,2023-06,2023-07,73.0,73.27574843249661
+Random forest,Tamil Nadu,2023-06,2023-07,381.0,188.40321068524216
+Random forest,Uttarakhand,2023-06,2023-07,7346.0,5932.971829878206
+Naive last value,Dadra and Nagar Haveli and Daman and Diu,2023-07,2023-08,6368.0,5502.0
+Naive last value,Goa,2023-07,2023-08,721.0,648.0
+Naive last value,Gujarat,2023-07,2023-08,9470.0,8607.0
+Naive last value,Haryana,2023-07,2023-08,56258.0,49393.0
+Naive last value,Jammu and Kashmir,2023-07,2023-08,6399.0,9978.0
+Naive last value,Jharkhand,2023-07,2023-08,622.0,1172.0
+Naive last value,Kerala,2023-07,2023-08,1368.0,1156.0
+Naive last value,Madhya Pradesh,2023-07,2023-08,3119.0,2562.0
+Naive last value,Odisha,2023-07,2023-08,10.0,102.0
+Naive last value,Sikkim,2023-07,2023-08,76.0,73.0
+Naive last value,Tamil Nadu,2023-07,2023-08,320.0,381.0
+Naive last value,Uttarakhand,2023-07,2023-08,8138.0,7346.0
+Linear regression,Dadra and Nagar Haveli and Daman and Diu,2023-07,2023-08,6368.0,5343.554937075186
+Linear regression,Goa,2023-07,2023-08,721.0,639.7071578699104
+Linear regression,Gujarat,2023-07,2023-08,9470.0,9858.20903214138
+Linear regression,Haryana,2023-07,2023-08,56258.0,45062.154244253405
+Linear regression,Jammu and Kashmir,2023-07,2023-08,6399.0,3375.1882331656693
+Linear regression,Jharkhand,2023-07,2023-08,622.0,1162.6447945705256
+Linear regression,Kerala,2023-07,2023-08,1368.0,1198.3462338777213
+Linear regression,Madhya Pradesh,2023-07,2023-08,3119.0,2224.6246974431315
+Linear regression,Odisha,2023-07,2023-08,10.0,63.784399988882626
+Linear regression,Sikkim,2023-07,2023-08,76.0,67.27025363364555
+Linear regression,Tamil Nadu,2023-07,2023-08,320.0,290.9186811881109
+Linear regression,Uttarakhand,2023-07,2023-08,8138.0,5953.062789984144
+Random forest,Dadra and Nagar Haveli and Daman and Diu,2023-07,2023-08,6368.0,5636.290841528662
+Random forest,Goa,2023-07,2023-08,721.0,627.9537635087031
+Random forest,Gujarat,2023-07,2023-08,9470.0,7550.624351124809
+Random forest,Haryana,2023-07,2023-08,56258.0,47494.68573162793
+Random forest,Jammu and Kashmir,2023-07,2023-08,6399.0,7290.300784923267
+Random forest,Jharkhand,2023-07,2023-08,622.0,1338.7542986430365
+Random forest,Kerala,2023-07,2023-08,1368.0,1406.4847982744423
+Random forest,Madhya Pradesh,2023-07,2023-08,3119.0,2032.6638293510703
+Random forest,Odisha,2023-07,2023-08,10.0,68.68544185173766
+Random forest,Sikkim,2023-07,2023-08,76.0,73.04415728328112
+Random forest,Tamil Nadu,2023-07,2023-08,320.0,243.83710380214703
+Random forest,Uttarakhand,2023-07,2023-08,8138.0,6740.564413573771
+Naive last value,Dadra and Nagar Haveli and Daman and Diu,2023-08,2023-09,6291.0,6368.0
+Naive last value,Goa,2023-08,2023-09,723.0,721.0
+Naive last value,Gujarat,2023-08,2023-09,10835.0,9470.0
+Naive last value,Haryana,2023-08,2023-09,60622.0,56258.0
+Naive last value,Jammu and Kashmir,2023-08,2023-09,4548.0,6399.0
+Naive last value,Jharkhand,2023-08,2023-09,1058.0,622.0
+Naive last value,Kerala,2023-08,2023-09,1684.0,1368.0
+Naive last value,Madhya Pradesh,2023-08,2023-09,2785.0,3119.0
+Naive last value,Odisha,2023-08,2023-09,43.0,10.0
+Naive last value,Sikkim,2023-08,2023-09,79.0,76.0
+Naive last value,Tamil Nadu,2023-08,2023-09,356.0,320.0
+Naive last value,Uttarakhand,2023-08,2023-09,7905.0,8138.0
+Linear regression,Dadra and Nagar Haveli and Daman and Diu,2023-08,2023-09,6291.0,5679.965216940323
+Linear regression,Goa,2023-08,2023-09,723.0,615.885923303684
+Linear regression,Gujarat,2023-08,2023-09,10835.0,9865.689985078468
+Linear regression,Haryana,2023-08,2023-09,60622.0,50796.34681060321
+Linear regression,Jammu and Kashmir,2023-08,2023-09,4548.0,3539.5207888949403
+Linear regression,Jharkhand,2023-08,2023-09,1058.0,1026.798930056848
+Linear regression,Kerala,2023-08,2023-09,1684.0,1323.4879545639685
+Linear regression,Madhya Pradesh,2023-08,2023-09,2785.0,2409.591650105061
+Linear regression,Odisha,2023-08,2023-09,43.0,41.759626144402084
+Linear regression,Sikkim,2023-08,2023-09,79.0,63.45459617583383
+Linear regression,Tamil Nadu,2023-08,2023-09,356.0,268.4899501775186
+Linear regression,Uttarakhand,2023-08,2023-09,7905.0,6293.3904483357155
+Random forest,Dadra and Nagar Haveli and Daman and Diu,2023-08,2023-09,6291.0,6329.396214259332
+Random forest,Goa,2023-08,2023-09,723.0,673.1841422833942
+Random forest,Gujarat,2023-08,2023-09,10835.0,7909.844118960107
+Random forest,Haryana,2023-08,2023-09,60622.0,52284.177735298064
+Random forest,Jammu and Kashmir,2023-08,2023-09,4548.0,6498.866942824425
+Random forest,Jharkhand,2023-08,2023-09,1058.0,773.6692000968051
+Random forest,Kerala,2023-08,2023-09,1684.0,1674.5379008636198
+Random forest,Madhya Pradesh,2023-08,2023-09,2785.0,3215.623189554658
+Random forest,Odisha,2023-08,2023-09,43.0,71.52079909291136
+Random forest,Sikkim,2023-08,2023-09,79.0,71.94287961698903
+Random forest,Tamil Nadu,2023-08,2023-09,356.0,203.6329505706853
+Random forest,Uttarakhand,2023-08,2023-09,7905.0,7026.260123904289

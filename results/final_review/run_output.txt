@@ -1,0 +1,89 @@
+Selected full panel: Naive last value
+Test metrics:
+             model          MAE         RMSE  WAPE_pct  n
+ Naive last value  5254.205128 19030.033494 15.161060 39
+    Random forest  8573.108934 27515.985437 24.737788 39
+Linear regression 11857.174300 37980.846211 34.213991 39
+State normalised summary:
+                  panel   selected_model  macro_state_normalised_mae_pct  macro_state_wape_pct  macro_state_mae  states
+all_13_complete_states Naive last value                       40.905517              23.90396      5254.205128      13
+Ranking summary:
+            ranking_method  mean_precision_at_3  mean_recall_at_3  mean_hit_rate_at_3  mean_spearman
+            Forecast-only             0.333333          0.250000            0.666667       0.972527
+              Growth-only             0.666667          0.500000            1.000000       0.245421
+                      PPS             0.777778          0.583333            1.000000       0.525261
+         Prior-exceedance             0.888889          0.666667            1.000000       0.191132
+State-relative z-forecast             0.888889          0.666667            1.000000       0.014652
+Monthly rankings:
+ target_month            ranking_method  k  test_states  actual_surge_states  true_positives_at_3  precision_at_3  recall_at_3  hit_rate_at_3  spearman_vs_actual_count
+     2023-07             Forecast-only  3           13                    4                    0        0.000000         0.00              0                  0.967033
+     2023-07          Prior-exceedance  3           13                    4                    2        0.666667         0.50              1                  0.341882
+     2023-07               Growth-only  3           13                    4                    2        0.666667         0.50              1                  0.060440
+     2023-07 State-relative z-forecast  3           13                    4                    3        1.000000         0.75              1                 -0.131868
+     2023-07                       PPS  3           13                    4                    2        0.666667         0.50              1                  0.470427
+     2023-08             Forecast-only  3           13                    4                    2        0.666667         0.50              1                  0.961538
+     2023-08          Prior-exceedance  3           13                    4                    3        1.000000         0.75              1                  0.030324
+     2023-08               Growth-only  3           13                    4                    2        0.666667         0.50              1                  0.170330
+     2023-08 State-relative z-forecast  3           13                    4                    2        0.666667         0.50              1                 -0.104396
+     2023-08                       PPS  3           13                    4                    3        1.000000         0.75              1                  0.406593
+     2023-09             Forecast-only  3           13                    4                    1        0.333333         0.25              1                  0.989011
+     2023-09          Prior-exceedance  3           13                    4                    3        1.000000         0.75              1                  0.201190
+     2023-09               Growth-only  3           13                    4                    2        0.666667         0.50              1                  0.505495
+     2023-09 State-relative z-forecast  3           13                    4                    3        1.000000         0.75              1                  0.280220
+     2023-09                       PPS  3           13                    4                    2        0.666667         0.50              1                  0.698763
+Top 3 picks:
+ target_month            ranking_method  rank                        selected_state_ut  actual_count  forecast_count  surge_threshold  actual_surge  ranking_score
+     2023-07             Forecast-only     1                                    Delhi      324134.0        220024.0        333289.75             0  220024.000000
+     2023-07             Forecast-only     2                                  Haryana       49393.0         45959.0         66199.25             0   45959.000000
+     2023-07             Forecast-only     3                                  Gujarat        8607.0          8145.0         16537.75             0    8145.000000
+     2023-07          Prior-exceedance     1                        Jammu and Kashmir        9978.0          3807.0          1703.00             1       2.000000
+     2023-07          Prior-exceedance     2                              Uttarakhand        7346.0          6616.0          5206.50             1       2.000000
+     2023-07          Prior-exceedance     3 Dadra and Nagar Haveli and Daman and Diu        5502.0          4639.0          7518.25             0       0.000000
+     2023-07               Growth-only     1                                      Goa         648.0           498.0           751.50             0       0.703218
+     2023-07               Growth-only     2                           Madhya Pradesh        2562.0          1591.0          2507.75             1       0.552730
+     2023-07               Growth-only     3                        Jammu and Kashmir        9978.0          3807.0          1703.00             1       0.188433
+     2023-07 State-relative z-forecast     1                        Jammu and Kashmir        9978.0          3807.0          1703.00             1       2.971830
+     2023-07 State-relative z-forecast     2                              Uttarakhand        7346.0          6616.0          5206.50             1       2.461844
+     2023-07 State-relative z-forecast     3                                   Odisha         102.0            81.0            92.50             1       0.649647
+     2023-07                       PPS     1                        Jammu and Kashmir        9978.0          3807.0          1703.00             1       0.817308
+     2023-07                       PPS     2                              Uttarakhand        7346.0          6616.0          5206.50             1       0.740385
+     2023-07                       PPS     3                                  Haryana       49393.0         45959.0         66199.25             0       0.721154
+     2023-08             Forecast-only     1                                    Delhi      379575.0        324134.0        333289.75             1  324134.000000
+     2023-08             Forecast-only     2                                  Haryana       56258.0         49393.0         66199.25             0   49393.000000
+     2023-08             Forecast-only     3                        Jammu and Kashmir        6399.0          9978.0          1703.00             1    9978.000000
+     2023-08          Prior-exceedance     1                        Jammu and Kashmir        6399.0          9978.0          1703.00             1       3.000000
+     2023-08          Prior-exceedance     2                              Uttarakhand        8138.0          7346.0          5206.50             1       3.000000
+     2023-08          Prior-exceedance     3                           Madhya Pradesh        3119.0          2562.0          2507.75             1       1.000000
+     2023-08               Growth-only     1                        Jammu and Kashmir        6399.0          9978.0          1703.00             1       0.963379
+     2023-08               Growth-only     2                           Madhya Pradesh        3119.0          2562.0          2507.75             1       0.476187
+     2023-08               Growth-only     3                                   Kerala        1368.0          1156.0          2148.00             0       0.390453
+     2023-08 State-relative z-forecast     1                        Jammu and Kashmir        6399.0          9978.0          1703.00             1       5.503859
+     2023-08 State-relative z-forecast     2                              Uttarakhand        8138.0          7346.0          5206.50             1       3.180113
+     2023-08 State-relative z-forecast     3                                   Odisha          10.0           102.0            92.50             0       0.929674
+     2023-08                       PPS     1                        Jammu and Kashmir        6399.0          9978.0          1703.00             1       0.865385
+     2023-08                       PPS     2                                    Delhi      379575.0        324134.0        333289.75             1       0.788462
+     2023-08                       PPS     3                           Madhya Pradesh        3119.0          2562.0          2507.75             1       0.750000
+     2023-09             Forecast-only     1                                    Delhi      371154.0        379575.0        333289.75             1  379575.000000
+     2023-09             Forecast-only     2                                  Haryana       60622.0         56258.0         66199.25             0   56258.000000
+     2023-09             Forecast-only     3                                  Gujarat       10835.0          9470.0         16537.75             0    9470.000000
+     2023-09          Prior-exceedance     1                        Jammu and Kashmir        4548.0          6399.0          1703.00             1       3.000000
+     2023-09          Prior-exceedance     2                              Uttarakhand        7905.0          8138.0          5206.50             1       3.000000
+     2023-09          Prior-exceedance     3                           Madhya Pradesh        2785.0          3119.0          2507.75             1       2.000000
+     2023-09               Growth-only     1                           Madhya Pradesh        2785.0          3119.0          2507.75             1       0.196655
+     2023-09               Growth-only     2                                   Kerala        1684.0          1368.0          2148.00             0       0.168250
+     2023-09               Growth-only     3                                    Delhi      371154.0        379575.0        333289.75             1       0.157895
+     2023-09 State-relative z-forecast     1                        Jammu and Kashmir        4548.0          6399.0          1703.00             1       4.336417
+     2023-09 State-relative z-forecast     2                              Uttarakhand        7905.0          8138.0          5206.50             1       3.882769
+     2023-09 State-relative z-forecast     3                           Madhya Pradesh        2785.0          3119.0          2507.75             1       1.699131
+     2023-09                       PPS     1                                    Delhi      371154.0        379575.0        333289.75             1       0.788462
+     2023-09                       PPS     2                           Madhya Pradesh        2785.0          3119.0          2507.75             1       0.769231
+     2023-09                       PPS     3                                   Kerala        1684.0          1368.0          2148.00             0       0.692308
+Leave-Delhi-out selected: Random forest
+Leave-Delhi-out test:
+             model         MAE        RMSE  WAPE_pct  n
+ Naive last value 1026.166667 1972.273040 13.350053 36
+    Random forest 1367.184806 2643.791094 17.786574 36
+Linear regression 1672.343945 3490.396617 21.756583 36
+Leave-Delhi-out summary:
+                  panel selected_model  macro_state_normalised_mae_pct  macro_state_wape_pct  macro_state_mae  states
+all_13_complete_states  Random forest                        42.39522             28.132662      1367.184806      12

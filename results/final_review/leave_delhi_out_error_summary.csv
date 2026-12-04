@@ -1,0 +1,2 @@
+panel,selected_model,macro_state_normalised_mae_pct,macro_state_wape_pct,macro_state_mae,states
+all_13_complete_states,Random forest,42.395219985536656,28.132661896245363,1367.1848058509877,12
