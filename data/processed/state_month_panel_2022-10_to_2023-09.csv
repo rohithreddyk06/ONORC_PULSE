@@ -1,0 +1,433 @@
+state_ut,month,month_start,txn_count_raw,txn_count,source_cell_status
+Andaman and Nicobar Islands,2022-10,2022-10-01,-,,dash_unreported
+Andaman and Nicobar Islands,2022-11,2022-11-01,14,14.0,reported_numeric
+Andaman and Nicobar Islands,2022-12,2022-12-01,17,17.0,reported_numeric
+Andaman and Nicobar Islands,2023-01,2023-01-01,15,15.0,reported_numeric
+Andaman and Nicobar Islands,2023-02,2023-02-01,19,19.0,reported_numeric
+Andaman and Nicobar Islands,2023-03,2023-03-01,9,9.0,reported_numeric
+Andaman and Nicobar Islands,2023-04,2023-04-01,-,,dash_unreported
+Andaman and Nicobar Islands,2023-05,2023-05-01,-,,dash_unreported
+Andaman and Nicobar Islands,2023-06,2023-06-01,-,,dash_unreported
+Andaman and Nicobar Islands,2023-07,2023-07-01,9,9.0,reported_numeric
+Andaman and Nicobar Islands,2023-08,2023-08-01,-,,dash_unreported
+Andaman and Nicobar Islands,2023-09,2023-09-01,17,17.0,reported_numeric
+Andhra Pradesh,2022-10,2022-10-01,36,36.0,reported_numeric
+Andhra Pradesh,2022-11,2022-11-01,31,31.0,reported_numeric
+Andhra Pradesh,2022-12,2022-12-01,56,56.0,reported_numeric
+Andhra Pradesh,2023-01,2023-01-01,158,158.0,reported_numeric
+Andhra Pradesh,2023-02,2023-02-01,133,133.0,reported_numeric
+Andhra Pradesh,2023-03,2023-03-01,158,158.0,reported_numeric
+Andhra Pradesh,2023-04,2023-04-01,1,1.0,reported_numeric
+Andhra Pradesh,2023-05,2023-05-01,2,2.0,reported_numeric
+Andhra Pradesh,2023-06,2023-06-01,2,2.0,reported_numeric
+Andhra Pradesh,2023-07,2023-07-01,-,,dash_unreported
+Andhra Pradesh,2023-08,2023-08-01,-,,dash_unreported
+Andhra Pradesh,2023-09,2023-09-01,-,,dash_unreported
+Arunachal Pradesh,2022-10,2022-10-01,-,,dash_unreported
+Arunachal Pradesh,2022-11,2022-11-01,-,,dash_unreported
+Arunachal Pradesh,2022-12,2022-12-01,-,,dash_unreported
+Arunachal Pradesh,2023-01,2023-01-01,2,2.0,reported_numeric
+Arunachal Pradesh,2023-02,2023-02-01,13,13.0,reported_numeric
+Arunachal Pradesh,2023-03,2023-03-01,30,30.0,reported_numeric
+Arunachal Pradesh,2023-04,2023-04-01,-,,dash_unreported
+Arunachal Pradesh,2023-05,2023-05-01,-,,dash_unreported
+Arunachal Pradesh,2023-06,2023-06-01,-,,dash_unreported
+Arunachal Pradesh,2023-07,2023-07-01,-,,dash_unreported
+Arunachal Pradesh,2023-08,2023-08-01,-,,dash_unreported
+Arunachal Pradesh,2023-09,2023-09-01,-,,dash_unreported
+Assam,2022-10,2022-10-01,-,,dash_unreported
+Assam,2022-11,2022-11-01,-,,dash_unreported
+Assam,2022-12,2022-12-01,-,,dash_unreported
+Assam,2023-01,2023-01-01,-,,dash_unreported
+Assam,2023-02,2023-02-01,-,,dash_unreported
+Assam,2023-03,2023-03-01,-,,dash_unreported
+Assam,2023-04,2023-04-01,-,,dash_unreported
+Assam,2023-05,2023-05-01,-,,dash_unreported
+Assam,2023-06,2023-06-01,-,,dash_unreported
+Assam,2023-07,2023-07-01,-,,dash_unreported
+Assam,2023-08,2023-08-01,6,6.0,reported_numeric
+Assam,2023-09,2023-09-01,4,4.0,reported_numeric
+Bihar,2022-10,2022-10-01,1653,1653.0,reported_numeric
+Bihar,2022-11,2022-11-01,4380,4380.0,reported_numeric
+Bihar,2022-12,2022-12-01,598,598.0,reported_numeric
+Bihar,2023-01,2023-01-01,2143,2143.0,reported_numeric
+Bihar,2023-02,2023-02-01,3216,3216.0,reported_numeric
+Bihar,2023-03,2023-03-01,3517,3517.0,reported_numeric
+Bihar,2023-04,2023-04-01,-,,dash_unreported
+Bihar,2023-05,2023-05-01,-,,dash_unreported
+Bihar,2023-06,2023-06-01,-,,dash_unreported
+Bihar,2023-07,2023-07-01,-,,dash_unreported
+Bihar,2023-08,2023-08-01,-,,dash_unreported
+Bihar,2023-09,2023-09-01,-,,dash_unreported
+Chandigarh,2022-10,2022-10-01,30,30.0,reported_numeric
+Chandigarh,2022-11,2022-11-01,34,34.0,reported_numeric
+Chandigarh,2022-12,2022-12-01,25,25.0,reported_numeric
+Chandigarh,2023-01,2023-01-01,7,7.0,reported_numeric
+Chandigarh,2023-02,2023-02-01,9,9.0,reported_numeric
+Chandigarh,2023-03,2023-03-01,3,3.0,reported_numeric
+Chandigarh,2023-04,2023-04-01,,,blank_cell
+Chandigarh,2023-05,2023-05-01,,,blank_cell
+Chandigarh,2023-06,2023-06-01,,,blank_cell
+Chandigarh,2023-07,2023-07-01,,,blank_cell
+Chandigarh,2023-08,2023-08-01,,,blank_cell
+Chandigarh,2023-09,2023-09-01,,,blank_cell
+Chhattisgarh,2022-10,2022-10-01,70,70.0,reported_numeric
+Chhattisgarh,2022-11,2022-11-01,404,404.0,reported_numeric
+Chhattisgarh,2022-12,2022-12-01,658,658.0,reported_numeric
+Chhattisgarh,2023-01,2023-01-01,4,4.0,reported_numeric
+Chhattisgarh,2023-02,2023-02-01,6,6.0,reported_numeric
+Chhattisgarh,2023-03,2023-03-01,132,132.0,reported_numeric
+Chhattisgarh,2023-04,2023-04-01,-,,dash_unreported
+Chhattisgarh,2023-05,2023-05-01,3,3.0,reported_numeric
+Chhattisgarh,2023-06,2023-06-01,67,67.0,reported_numeric
+Chhattisgarh,2023-07,2023-07-01,-,,dash_unreported
+Chhattisgarh,2023-08,2023-08-01,-,,dash_unreported
+Chhattisgarh,2023-09,2023-09-01,-,,dash_unreported
+Dadra and Nagar Haveli and Daman and Diu,2022-10,2022-10-01,5881,5881.0,reported_numeric
+Dadra and Nagar Haveli and Daman and Diu,2022-11,2022-11-01,7913,7913.0,reported_numeric
+Dadra and Nagar Haveli and Daman and Diu,2022-12,2022-12-01,9039,9039.0,reported_numeric
+Dadra and Nagar Haveli and Daman and Diu,2023-01,2023-01-01,4761,4761.0,reported_numeric
+Dadra and Nagar Haveli and Daman and Diu,2023-02,2023-02-01,6334,6334.0,reported_numeric
+Dadra and Nagar Haveli and Daman and Diu,2023-03,2023-03-01,5016,5016.0,reported_numeric
+Dadra and Nagar Haveli and Daman and Diu,2023-04,2023-04-01,4305,4305.0,reported_numeric
+Dadra and Nagar Haveli and Daman and Diu,2023-05,2023-05-01,4171,4171.0,reported_numeric
+Dadra and Nagar Haveli and Daman and Diu,2023-06,2023-06-01,4639,4639.0,reported_numeric
+Dadra and Nagar Haveli and Daman and Diu,2023-07,2023-07-01,5502,5502.0,reported_numeric
+Dadra and Nagar Haveli and Daman and Diu,2023-08,2023-08-01,6368,6368.0,reported_numeric
+Dadra and Nagar Haveli and Daman and Diu,2023-09,2023-09-01,6291,6291.0,reported_numeric
+Delhi,2022-10,2022-10-01,322669,322669.0,reported_numeric
+Delhi,2022-11,2022-11-01,312226,312226.0,reported_numeric
+Delhi,2022-12,2022-12-01,340973,340973.0,reported_numeric
+Delhi,2023-01,2023-01-01,309888,309888.0,reported_numeric
+Delhi,2023-02,2023-02-01,285109,285109.0,reported_numeric
+Delhi,2023-03,2023-03-01,340311,340311.0,reported_numeric
+Delhi,2023-04,2023-04-01,220305,220305.0,reported_numeric
+Delhi,2023-05,2023-05-01,206447,206447.0,reported_numeric
+Delhi,2023-06,2023-06-01,220024,220024.0,reported_numeric
+Delhi,2023-07,2023-07-01,324134,324134.0,reported_numeric
+Delhi,2023-08,2023-08-01,379575,379575.0,reported_numeric
+Delhi,2023-09,2023-09-01,371154,371154.0,reported_numeric
+Goa,2022-10,2022-10-01,312,312.0,reported_numeric
+Goa,2022-11,2022-11-01,592,592.0,reported_numeric
+Goa,2022-12,2022-12-01,665,665.0,reported_numeric
+Goa,2023-01,2023-01-01,786,786.0,reported_numeric
+Goa,2023-02,2023-02-01,756,756.0,reported_numeric
+Goa,2023-03,2023-03-01,738,738.0,reported_numeric
+Goa,2023-04,2023-04-01,548,548.0,reported_numeric
+Goa,2023-05,2023-05-01,246,246.0,reported_numeric
+Goa,2023-06,2023-06-01,498,498.0,reported_numeric
+Goa,2023-07,2023-07-01,648,648.0,reported_numeric
+Goa,2023-08,2023-08-01,721,721.0,reported_numeric
+Goa,2023-09,2023-09-01,723,723.0,reported_numeric
+Gujarat,2022-10,2022-10-01,15825,15825.0,reported_numeric
+Gujarat,2022-11,2022-11-01,14133,14133.0,reported_numeric
+Gujarat,2022-12,2022-12-01,23012,23012.0,reported_numeric
+Gujarat,2023-01,2023-01-01,15994,15994.0,reported_numeric
+Gujarat,2023-02,2023-02-01,16545,16545.0,reported_numeric
+Gujarat,2023-03,2023-03-01,16516,16516.0,reported_numeric
+Gujarat,2023-04,2023-04-01,8068,8068.0,reported_numeric
+Gujarat,2023-05,2023-05-01,8845,8845.0,reported_numeric
+Gujarat,2023-06,2023-06-01,8145,8145.0,reported_numeric
+Gujarat,2023-07,2023-07-01,8607,8607.0,reported_numeric
+Gujarat,2023-08,2023-08-01,9470,9470.0,reported_numeric
+Gujarat,2023-09,2023-09-01,10835,10835.0,reported_numeric
+Haryana,2022-10,2022-10-01,55292,55292.0,reported_numeric
+Haryana,2022-11,2022-11-01,71440,71440.0,reported_numeric
+Haryana,2022-12,2022-12-01,76892,76892.0,reported_numeric
+Haryana,2023-01,2023-01-01,48178,48178.0,reported_numeric
+Haryana,2023-02,2023-02-01,50477,50477.0,reported_numeric
+Haryana,2023-03,2023-03-01,48718,48718.0,reported_numeric
+Haryana,2023-04,2023-04-01,40357,40357.0,reported_numeric
+Haryana,2023-05,2023-05-01,40251,40251.0,reported_numeric
+Haryana,2023-06,2023-06-01,45959,45959.0,reported_numeric
+Haryana,2023-07,2023-07-01,49393,49393.0,reported_numeric
+Haryana,2023-08,2023-08-01,56258,56258.0,reported_numeric
+Haryana,2023-09,2023-09-01,60622,60622.0,reported_numeric
+Himachal Pradesh,2022-10,2022-10-01,5032,5032.0,reported_numeric
+Himachal Pradesh,2022-11,2022-11-01,6088,6088.0,reported_numeric
+Himachal Pradesh,2022-12,2022-12-01,6459,6459.0,reported_numeric
+Himachal Pradesh,2023-01,2023-01-01,4224,4224.0,reported_numeric
+Himachal Pradesh,2023-02,2023-02-01,3924,3924.0,reported_numeric
+Himachal Pradesh,2023-03,2023-03-01,3008,3008.0,reported_numeric
+Himachal Pradesh,2023-04,2023-04-01,10900,10900.0,reported_numeric
+Himachal Pradesh,2023-05,2023-05-01,12532,12532.0,reported_numeric
+Himachal Pradesh,2023-06,2023-06-01,13903,13903.0,reported_numeric
+Himachal Pradesh,2023-07,2023-07-01,15706,15706.0,reported_numeric
+Himachal Pradesh,2023-08,2023-08-01,-,,dash_unreported
+Himachal Pradesh,2023-09,2023-09-01,-,,dash_unreported
+Jammu and Kashmir,2022-10,2022-10-01,2307,2307.0,reported_numeric
+Jammu and Kashmir,2022-11,2022-11-01,1862,1862.0,reported_numeric
+Jammu and Kashmir,2022-12,2022-12-01,1968,1968.0,reported_numeric
+Jammu and Kashmir,2023-01,2023-01-01,954,954.0,reported_numeric
+Jammu and Kashmir,2023-02,2023-02-01,747,747.0,reported_numeric
+Jammu and Kashmir,2023-03,2023-03-01,1072,1072.0,reported_numeric
+Jammu and Kashmir,2023-04,2023-04-01,1226,1226.0,reported_numeric
+Jammu and Kashmir,2023-05,2023-05-01,3153,3153.0,reported_numeric
+Jammu and Kashmir,2023-06,2023-06-01,3807,3807.0,reported_numeric
+Jammu and Kashmir,2023-07,2023-07-01,9978,9978.0,reported_numeric
+Jammu and Kashmir,2023-08,2023-08-01,6399,6399.0,reported_numeric
+Jammu and Kashmir,2023-09,2023-09-01,4548,4548.0,reported_numeric
+Jharkhand,2022-10,2022-10-01,1014,1014.0,reported_numeric
+Jharkhand,2022-11,2022-11-01,1407,1407.0,reported_numeric
+Jharkhand,2022-12,2022-12-01,1355,1355.0,reported_numeric
+Jharkhand,2023-01,2023-01-01,1563,1563.0,reported_numeric
+Jharkhand,2023-02,2023-02-01,1297,1297.0,reported_numeric
+Jharkhand,2023-03,2023-03-01,1081,1081.0,reported_numeric
+Jharkhand,2023-04,2023-04-01,897,897.0,reported_numeric
+Jharkhand,2023-05,2023-05-01,882,882.0,reported_numeric
+Jharkhand,2023-06,2023-06-01,995,995.0,reported_numeric
+Jharkhand,2023-07,2023-07-01,1172,1172.0,reported_numeric
+Jharkhand,2023-08,2023-08-01,622,622.0,reported_numeric
+Jharkhand,2023-09,2023-09-01,1058,1058.0,reported_numeric
+Karnataka,2022-10,2022-10-01,1412,1412.0,reported_numeric
+Karnataka,2022-11,2022-11-01,1642,1642.0,reported_numeric
+Karnataka,2022-12,2022-12-01,1755,1755.0,reported_numeric
+Karnataka,2023-01,2023-01-01,1865,1865.0,reported_numeric
+Karnataka,2023-02,2023-02-01,1764,1764.0,reported_numeric
+Karnataka,2023-03,2023-03-01,1774,1774.0,reported_numeric
+Karnataka,2023-04,2023-04-01,4,4.0,reported_numeric
+Karnataka,2023-05,2023-05-01,-,,dash_unreported
+Karnataka,2023-06,2023-06-01,-,,dash_unreported
+Karnataka,2023-07,2023-07-01,-,,dash_unreported
+Karnataka,2023-08,2023-08-01,-,,dash_unreported
+Karnataka,2023-09,2023-09-01,-,,dash_unreported
+Kerala,2022-10,2022-10-01,2025,2025.0,reported_numeric
+Kerala,2022-11,2022-11-01,2286,2286.0,reported_numeric
+Kerala,2022-12,2022-12-01,2331,2331.0,reported_numeric
+Kerala,2023-01,2023-01-01,1368,1368.0,reported_numeric
+Kerala,2023-02,2023-02-01,1565,1565.0,reported_numeric
+Kerala,2023-03,2023-03-01,1734,1734.0,reported_numeric
+Kerala,2023-04,2023-04-01,778,778.0,reported_numeric
+Kerala,2023-05,2023-05-01,846,846.0,reported_numeric
+Kerala,2023-06,2023-06-01,782,782.0,reported_numeric
+Kerala,2023-07,2023-07-01,1156,1156.0,reported_numeric
+Kerala,2023-08,2023-08-01,1368,1368.0,reported_numeric
+Kerala,2023-09,2023-09-01,1684,1684.0,reported_numeric
+Ladakh,2022-10,2022-10-01,-,,dash_unreported
+Ladakh,2022-11,2022-11-01,-,,dash_unreported
+Ladakh,2022-12,2022-12-01,-,,dash_unreported
+Ladakh,2023-01,2023-01-01,1,1.0,reported_numeric
+Ladakh,2023-02,2023-02-01,7,7.0,reported_numeric
+Ladakh,2023-03,2023-03-01,16,16.0,reported_numeric
+Ladakh,2023-04,2023-04-01,-,,dash_unreported
+Ladakh,2023-05,2023-05-01,-,,dash_unreported
+Ladakh,2023-06,2023-06-01,42,42.0,reported_numeric
+Ladakh,2023-07,2023-07-01,-,,dash_unreported
+Ladakh,2023-08,2023-08-01,-,,dash_unreported
+Ladakh,2023-09,2023-09-01,36,36.0,reported_numeric
+Lakshadweep,2022-10,2022-10-01,-,,dash_unreported
+Lakshadweep,2022-11,2022-11-01,-,,dash_unreported
+Lakshadweep,2022-12,2022-12-01,-,,dash_unreported
+Lakshadweep,2023-01,2023-01-01,-,,dash_unreported
+Lakshadweep,2023-02,2023-02-01,-,,dash_unreported
+Lakshadweep,2023-03,2023-03-01,-,,dash_unreported
+Lakshadweep,2023-04,2023-04-01,-,,dash_unreported
+Lakshadweep,2023-05,2023-05-01,-,,dash_unreported
+Lakshadweep,2023-06,2023-06-01,-,,dash_unreported
+Lakshadweep,2023-07,2023-07-01,-,,dash_unreported
+Lakshadweep,2023-08,2023-08-01,-,,dash_unreported
+Lakshadweep,2023-09,2023-09-01,-,,dash_unreported
+Madhya Pradesh,2022-10,2022-10-01,1370,1370.0,reported_numeric
+Madhya Pradesh,2022-11,2022-11-01,2250,2250.0,reported_numeric
+Madhya Pradesh,2022-12,2022-12-01,2925,2925.0,reported_numeric
+Madhya Pradesh,2023-01,2023-01-01,2309,2309.0,reported_numeric
+Madhya Pradesh,2023-02,2023-02-01,1766,1766.0,reported_numeric
+Madhya Pradesh,2023-03,2023-03-01,2574,2574.0,reported_numeric
+Madhya Pradesh,2023-04,2023-04-01,1823,1823.0,reported_numeric
+Madhya Pradesh,2023-05,2023-05-01,915,915.0,reported_numeric
+Madhya Pradesh,2023-06,2023-06-01,1591,1591.0,reported_numeric
+Madhya Pradesh,2023-07,2023-07-01,2562,2562.0,reported_numeric
+Madhya Pradesh,2023-08,2023-08-01,3119,3119.0,reported_numeric
+Madhya Pradesh,2023-09,2023-09-01,2785,2785.0,reported_numeric
+Maharashtra,2022-10,2022-10-01,17695,17695.0,reported_numeric
+Maharashtra,2022-11,2022-11-01,24671,24671.0,reported_numeric
+Maharashtra,2022-12,2022-12-01,32496,32496.0,reported_numeric
+Maharashtra,2023-01,2023-01-01,21223,21223.0,reported_numeric
+Maharashtra,2023-02,2023-02-01,21222,21222.0,reported_numeric
+Maharashtra,2023-03,2023-03-01,23075,23075.0,reported_numeric
+Maharashtra,2023-04,2023-04-01,21153,21153.0,reported_numeric
+Maharashtra,2023-05,2023-05-01,18524,18524.0,reported_numeric
+Maharashtra,2023-06,2023-06-01,-,,dash_unreported
+Maharashtra,2023-07,2023-07-01,1093,1093.0,reported_numeric
+Maharashtra,2023-08,2023-08-01,30229,30229.0,reported_numeric
+Maharashtra,2023-09,2023-09-01,32719,32719.0,reported_numeric
+Manipur,2022-10,2022-10-01,-,,dash_unreported
+Manipur,2022-11,2022-11-01,-,,dash_unreported
+Manipur,2022-12,2022-12-01,-,,dash_unreported
+Manipur,2023-01,2023-01-01,-,,dash_unreported
+Manipur,2023-02,2023-02-01,-,,dash_unreported
+Manipur,2023-03,2023-03-01,-,,dash_unreported
+Manipur,2023-04,2023-04-01,-,,dash_unreported
+Manipur,2023-05,2023-05-01,,,blank_cell
+Manipur,2023-06,2023-06-01,,,blank_cell
+Manipur,2023-07,2023-07-01,,,blank_cell
+Manipur,2023-08,2023-08-01,,,blank_cell
+Manipur,2023-09,2023-09-01,,,blank_cell
+Meghalaya,2022-10,2022-10-01,5,5.0,reported_numeric
+Meghalaya,2022-11,2022-11-01,6,6.0,reported_numeric
+Meghalaya,2022-12,2022-12-01,8,8.0,reported_numeric
+Meghalaya,2023-01,2023-01-01,6,6.0,reported_numeric
+Meghalaya,2023-02,2023-02-01,6,6.0,reported_numeric
+Meghalaya,2023-03,2023-03-01,8,8.0,reported_numeric
+Meghalaya,2023-04,2023-04-01,-,,dash_unreported
+Meghalaya,2023-05,2023-05-01,-,,dash_unreported
+Meghalaya,2023-06,2023-06-01,-,,dash_unreported
+Meghalaya,2023-07,2023-07-01,-,,dash_unreported
+Meghalaya,2023-08,2023-08-01,17,17.0,reported_numeric
+Meghalaya,2023-09,2023-09-01,17,17.0,reported_numeric
+Mizoram,2022-10,2022-10-01,-,,dash_unreported
+Mizoram,2022-11,2022-11-01,-,,dash_unreported
+Mizoram,2022-12,2022-12-01,-,,dash_unreported
+Mizoram,2023-01,2023-01-01,-,,dash_unreported
+Mizoram,2023-02,2023-02-01,3,3.0,reported_numeric
+Mizoram,2023-03,2023-03-01,-,,dash_unreported
+Mizoram,2023-04,2023-04-01,-,,dash_unreported
+Mizoram,2023-05,2023-05-01,-,,dash_unreported
+Mizoram,2023-06,2023-06-01,30,30.0,reported_numeric
+Mizoram,2023-07,2023-07-01,66,66.0,reported_numeric
+Mizoram,2023-08,2023-08-01,41,41.0,reported_numeric
+Mizoram,2023-09,2023-09-01,-,,dash_unreported
+Nagaland,2022-10,2022-10-01,-,,dash_unreported
+Nagaland,2022-11,2022-11-01,4,4.0,reported_numeric
+Nagaland,2022-12,2022-12-01,-,,dash_unreported
+Nagaland,2023-01,2023-01-01,-,,dash_unreported
+Nagaland,2023-02,2023-02-01,4,4.0,reported_numeric
+Nagaland,2023-03,2023-03-01,8,8.0,reported_numeric
+Nagaland,2023-04,2023-04-01,-,,dash_unreported
+Nagaland,2023-05,2023-05-01,-,,dash_unreported
+Nagaland,2023-06,2023-06-01,-,,dash_unreported
+Nagaland,2023-07,2023-07-01,-,,dash_unreported
+Nagaland,2023-08,2023-08-01,-,,dash_unreported
+Nagaland,2023-09,2023-09-01,-,,dash_unreported
+Odisha,2022-10,2022-10-01,32,32.0,reported_numeric
+Odisha,2022-11,2022-11-01,24,24.0,reported_numeric
+Odisha,2022-12,2022-12-01,31,31.0,reported_numeric
+Odisha,2023-01,2023-01-01,136,136.0,reported_numeric
+Odisha,2023-02,2023-02-01,17,17.0,reported_numeric
+Odisha,2023-03,2023-03-01,103,103.0,reported_numeric
+Odisha,2023-04,2023-04-01,61,61.0,reported_numeric
+Odisha,2023-05,2023-05-01,90,90.0,reported_numeric
+Odisha,2023-06,2023-06-01,81,81.0,reported_numeric
+Odisha,2023-07,2023-07-01,102,102.0,reported_numeric
+Odisha,2023-08,2023-08-01,10,10.0,reported_numeric
+Odisha,2023-09,2023-09-01,43,43.0,reported_numeric
+Puducherry,2022-10,2022-10-01,76,76.0,reported_numeric
+Puducherry,2022-11,2022-11-01,160,160.0,reported_numeric
+Puducherry,2022-12,2022-12-01,99,99.0,reported_numeric
+Puducherry,2023-01,2023-01-01,-,,dash_unreported
+Puducherry,2023-02,2023-02-01,-,,dash_unreported
+Puducherry,2023-03,2023-03-01,-,,dash_unreported
+Puducherry,2023-04,2023-04-01,,,blank_cell
+Puducherry,2023-05,2023-05-01,,,blank_cell
+Puducherry,2023-06,2023-06-01,,,blank_cell
+Puducherry,2023-07,2023-07-01,,,blank_cell
+Puducherry,2023-08,2023-08-01,,,blank_cell
+Puducherry,2023-09,2023-09-01,,,blank_cell
+Punjab,2022-10,2022-10-01,978,978.0,reported_numeric
+Punjab,2022-11,2022-11-01,21,21.0,reported_numeric
+Punjab,2022-12,2022-12-01,-,,dash_unreported
+Punjab,2023-01,2023-01-01,1551,1551.0,reported_numeric
+Punjab,2023-02,2023-02-01,2525,2525.0,reported_numeric
+Punjab,2023-03,2023-03-01,2968,2968.0,reported_numeric
+Punjab,2023-04,2023-04-01,1409,1409.0,reported_numeric
+Punjab,2023-05,2023-05-01,,,blank_cell
+Punjab,2023-06,2023-06-01,,,blank_cell
+Punjab,2023-07,2023-07-01,378,378.0,reported_numeric
+Punjab,2023-08,2023-08-01,1,1.0,reported_numeric
+Punjab,2023-09,2023-09-01,,,blank_cell
+Rajasthan,2022-10,2022-10-01,3972,3972.0,reported_numeric
+Rajasthan,2022-11,2022-11-01,6909,6909.0,reported_numeric
+Rajasthan,2022-12,2022-12-01,9143,9143.0,reported_numeric
+Rajasthan,2023-01,2023-01-01,3644,3644.0,reported_numeric
+Rajasthan,2023-02,2023-02-01,4275,4275.0,reported_numeric
+Rajasthan,2023-03,2023-03-01,5857,5857.0,reported_numeric
+Rajasthan,2023-04,2023-04-01,-,,dash_unreported
+Rajasthan,2023-05,2023-05-01,-,,dash_unreported
+Rajasthan,2023-06,2023-06-01,-,,dash_unreported
+Rajasthan,2023-07,2023-07-01,-,,dash_unreported
+Rajasthan,2023-08,2023-08-01,-,,dash_unreported
+Rajasthan,2023-09,2023-09-01,-,,dash_unreported
+Sikkim,2022-10,2022-10-01,39,39.0,reported_numeric
+Sikkim,2022-11,2022-11-01,92,92.0,reported_numeric
+Sikkim,2022-12,2022-12-01,96,96.0,reported_numeric
+Sikkim,2023-01,2023-01-01,41,41.0,reported_numeric
+Sikkim,2023-02,2023-02-01,53,53.0,reported_numeric
+Sikkim,2023-03,2023-03-01,68,68.0,reported_numeric
+Sikkim,2023-04,2023-04-01,66,66.0,reported_numeric
+Sikkim,2023-05,2023-05-01,59,59.0,reported_numeric
+Sikkim,2023-06,2023-06-01,71,71.0,reported_numeric
+Sikkim,2023-07,2023-07-01,73,73.0,reported_numeric
+Sikkim,2023-08,2023-08-01,76,76.0,reported_numeric
+Sikkim,2023-09,2023-09-01,79,79.0,reported_numeric
+Tamil Nadu,2022-10,2022-10-01,466,466.0,reported_numeric
+Tamil Nadu,2022-11,2022-11-01,624,624.0,reported_numeric
+Tamil Nadu,2022-12,2022-12-01,589,589.0,reported_numeric
+Tamil Nadu,2023-01,2023-01-01,24,24.0,reported_numeric
+Tamil Nadu,2023-02,2023-02-01,281,281.0,reported_numeric
+Tamil Nadu,2023-03,2023-03-01,248,248.0,reported_numeric
+Tamil Nadu,2023-04,2023-04-01,431,431.0,reported_numeric
+Tamil Nadu,2023-05,2023-05-01,429,429.0,reported_numeric
+Tamil Nadu,2023-06,2023-06-01,405,405.0,reported_numeric
+Tamil Nadu,2023-07,2023-07-01,381,381.0,reported_numeric
+Tamil Nadu,2023-08,2023-08-01,320,320.0,reported_numeric
+Tamil Nadu,2023-09,2023-09-01,356,356.0,reported_numeric
+Telangana,2022-10,2022-10-01,469,469.0,reported_numeric
+Telangana,2022-11,2022-11-01,489,489.0,reported_numeric
+Telangana,2022-12,2022-12-01,1126,1126.0,reported_numeric
+Telangana,2023-01,2023-01-01,301,301.0,reported_numeric
+Telangana,2023-02,2023-02-01,340,340.0,reported_numeric
+Telangana,2023-03,2023-03-01,225,225.0,reported_numeric
+Telangana,2023-04,2023-04-01,1386,1386.0,reported_numeric
+Telangana,2023-05,2023-05-01,1198,1198.0,reported_numeric
+Telangana,2023-06,2023-06-01,1533,1533.0,reported_numeric
+Telangana,2023-07,2023-07-01,-,,dash_unreported
+Telangana,2023-08,2023-08-01,-,,dash_unreported
+Telangana,2023-09,2023-09-01,-,,dash_unreported
+Tripura,2022-10,2022-10-01,14,14.0,reported_numeric
+Tripura,2022-11,2022-11-01,1092,1092.0,reported_numeric
+Tripura,2022-12,2022-12-01,1552,1552.0,reported_numeric
+Tripura,2023-01,2023-01-01,1764,1764.0,reported_numeric
+Tripura,2023-02,2023-02-01,1890,1890.0,reported_numeric
+Tripura,2023-03,2023-03-01,1647,1647.0,reported_numeric
+Tripura,2023-04,2023-04-01,-,,dash_unreported
+Tripura,2023-05,2023-05-01,9,9.0,reported_numeric
+Tripura,2023-06,2023-06-01,12,12.0,reported_numeric
+Tripura,2023-07,2023-07-01,27,27.0,reported_numeric
+Tripura,2023-08,2023-08-01,13,13.0,reported_numeric
+Tripura,2023-09,2023-09-01,16,16.0,reported_numeric
+Uttar Pradesh,2022-10,2022-10-01,-,,dash_unreported
+Uttar Pradesh,2022-11,2022-11-01,139,139.0,reported_numeric
+Uttar Pradesh,2022-12,2022-12-01,-,,dash_unreported
+Uttar Pradesh,2023-01,2023-01-01,5851,5851.0,reported_numeric
+Uttar Pradesh,2023-02,2023-02-01,4720,4720.0,reported_numeric
+Uttar Pradesh,2023-03,2023-03-01,4160,4160.0,reported_numeric
+Uttar Pradesh,2023-04,2023-04-01,-,,dash_unreported
+Uttar Pradesh,2023-05,2023-05-01,-,,dash_unreported
+Uttar Pradesh,2023-06,2023-06-01,-,,dash_unreported
+Uttar Pradesh,2023-07,2023-07-01,-,,dash_unreported
+Uttar Pradesh,2023-08,2023-08-01,-,,dash_unreported
+Uttar Pradesh,2023-09,2023-09-01,-,,dash_unreported
+Uttarakhand,2022-10,2022-10-01,4702,4702.0,reported_numeric
+Uttarakhand,2022-11,2022-11-01,5310,5310.0,reported_numeric
+Uttarakhand,2022-12,2022-12-01,5548,5548.0,reported_numeric
+Uttarakhand,2023-01,2023-01-01,4222,4222.0,reported_numeric
+Uttarakhand,2023-02,2023-02-01,4051,4051.0,reported_numeric
+Uttarakhand,2023-03,2023-03-01,3950,3950.0,reported_numeric
+Uttarakhand,2023-04,2023-04-01,4896,4896.0,reported_numeric
+Uttarakhand,2023-05,2023-05-01,5647,5647.0,reported_numeric
+Uttarakhand,2023-06,2023-06-01,6616,6616.0,reported_numeric
+Uttarakhand,2023-07,2023-07-01,7346,7346.0,reported_numeric
+Uttarakhand,2023-08,2023-08-01,8138,8138.0,reported_numeric
+Uttarakhand,2023-09,2023-09-01,7905,7905.0,reported_numeric
+West Bengal,2022-10,2022-10-01,227,227.0,reported_numeric
+West Bengal,2022-11,2022-11-01,760,760.0,reported_numeric
+West Bengal,2022-12,2022-12-01,1451,1451.0,reported_numeric
+West Bengal,2023-01,2023-01-01,-,,dash_unreported
+West Bengal,2023-02,2023-02-01,19,19.0,reported_numeric
+West Bengal,2023-03,2023-03-01,20,20.0,reported_numeric
+West Bengal,2023-04,2023-04-01,754,754.0,reported_numeric
+West Bengal,2023-05,2023-05-01,690,690.0,reported_numeric
+West Bengal,2023-06,2023-06-01,692,692.0,reported_numeric
+West Bengal,2023-07,2023-07-01,878,878.0,reported_numeric
+West Bengal,2023-08,2023-08-01,1026,1026.0,reported_numeric
+West Bengal,2023-09,2023-09-01,426,426.0,reported_numeric
