@@ -1,0 +1,9 @@
+Environment used for the reported reproducibility run
+Python 3.13.5
+pandas 2.2.3
+numpy 2.3.5
+matplotlib 3.10.8
+scikit-learn 1.8.0
+scipy 1.17.0
+
+The package versions above are pinned in requirements.txt.
