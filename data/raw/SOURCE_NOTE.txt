@@ -1,0 +1,59 @@
+SOURCE NOTE - ONORC-PULSE FINAL-SUBMISSION DATA
+
+PRIMARY STATE/UT-MONTH MODELLING SOURCE
+Government of India, Rajya Sabha, Unstarred Question No. 1507,
+answered 15 December 2023, Annexure-I: month-wise State-wise inter-State
+ONORC transactions for October 2022 to September 2023.
+URL: https://sansad.in/getFile/annex/262/AU1507.pdf?source=pqars
+
+The source annexure contains 36 States/UTs and 12 monthly columns (432
+possible cells). The table was transcribed to the raw CSV. Numeric cells,
+dash-coded cells and blank cells are retained separately. Neither dashes nor
+blanks are converted to zero. All 12 monthly sums of numeric State/UT cells
+match the official grand totals printed in the annexure.
+
+A second keyed digital transcription is stored in:
+- data/audit/secondary_source_transcription.csv
+- data/audit/transcription_cell_comparison.csv
+- data/audit/transcription_check_summary.json
+
+The cell-level provenance register is:
+- data/audit/source_cell_provenance.csv
+
+It records source PDF page, annexure row, month column, cell coordinate,
+raw source-cell representation and source URL. The digital second-pass
+comparison is not independent human sign-off. Before submission, a team
+member must visually verify each cell against the official PDF and record
+reviewer/date in the team audit log.
+
+The 36 x 12 table contains 297 numeric cells, 115 dash-coded cells and 20
+blank cells. Only 13 State/UTs have complete 12-month data and are included
+in the balanced forecasting panel. The source does not define the meanings
+of dash-coded or blank cells. They must not be assumed to mean zero.
+
+OGD CATALOG AUDIT
+Government of India OGD ONORC catalog:
+https://data.gov.in/catalog/one-nation-one-ration-card-onorc-plan
+The public listing identifies a State-wise inter-State resource and the
+field txn_count, but at the audit date listed granularity as "Others" and
+did not expose a verifiable monthly State/UT download and time index. The
+parliamentary annexure is therefore used for this reproducible monthly audit.
+
+SEPARATE HISTORICAL CONTEXT SOURCE - NOT MERGED INTO MODEL PANEL
+Government of India, Lok Sabha, Unstarred Question No. 4505, answered
+30 March 2022, Annexure-III: 32 national aggregate monthly inter-State
+observations from August 2019 through March 2022; March is partial through
+24 March.
+URL: https://sansad.in/getFile/loksabhaquestions/annex/178/AU4505.pdf?source=pqals
+
+This source is national aggregate only, not State/UT-by-month. The later
+State/UT monthly table begins in October 2022. The six-month period April-
+September 2022 remains a gap; the two segments are kept separate and are
+not interpolated or merged into a continuous State/UT series.
+
+LATER ANNUAL CONTEXT - NOT MERGED INTO MODEL PANEL
+Government of India, Lok Sabha, Unstarred Question No. 5416, answered
+25 March 2026, Annexure-II: State/UT inter-State totals for 2024 and 2025.
+URL: https://sansad.in/getFile/loksabhaquestions/annex/187/AU5416_pc5RPt.pdf?source=pqals
+
+These observations are annual and are not merged into a monthly time series.
