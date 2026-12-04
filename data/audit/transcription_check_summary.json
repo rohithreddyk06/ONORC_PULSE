@@ -1,0 +1,9 @@
+{
+  "primary_cell_count": 432,
+  "secondary_cell_count": 432,
+  "matched_cells": 432,
+  "mismatched_cells": 0,
+  "status": "PASS",
+  "method": "Second keyed transcription from official Annexure-I parsed table; cell-by-cell exact comparison after removing numeric thousands separators.",
+  "caveat": "This is a digital second-pass transcription check, not independent human sign-off. A team member should visually verify the CSV/source locations against the PDF before final submission."
+}
