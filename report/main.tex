@@ -1,0 +1,237 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage{array}
+\usepackage{balance}
+\usepackage{microtype}
+\title{ONORC-PULSE: An Explainable Machine Learning Early-Warning Framework for Forecasting Inter-State Ration Portability Activity in India}
+\author{\IEEEauthorblockN{Kshitij Raj (B2026080), Preethi P H (B2026091), Rohith Reddy (B2026096)}
+\IEEEauthorblockA{Team 29, Big Data Analytics\\Goa Institute of Management\\
+kshitij.raj2026b@gim.ac.in; preethi.h2026b@gim.ac.in;\\
+rohith.kolakalapudi2026b@gim.ac.in}}
+\begin{document}
+\maketitle
+\begin{abstract}
+The One Nation One Ration Card (ONORC) system enables eligible beneficiaries to draw food-grain entitlements outside their home State or Union Territory. This study examines whether reported inter-State portability activity can support short-horizon forecasting and a transparent administrative watchlist. The Open Government Data (OGD) catalog identifies a State-wise inter-State transaction resource, but its public listing does not expose a downloadable file or a clear time granularity. We therefore audited and transcribed the official monthly State/UT table in Rajya Sabha Unstarred Question 1507 for October 2022--September 2023. Of 432 possible State/UT-month cells, 297 are numeric, 115 are dash-coded and 20 are blank; only 13 units have complete 12-month series. On this balanced panel, a rolling-origin comparison of a naive last-value forecast, linear regression and random forest selected the naive baseline on validation. It also achieved the lowest test error (MAE 5,254; RMSE 19,030; WAPE 15.16\%). An exploratory Portability Pressure Score (PPS) improved mean top-three surge precision over forecast-only ranking, but reduced overall rank correlation with observed activity. Against three additional decision-matched rankings, prior-exceedance and State-relative standardised forecasts each achieved mean precision@3 of 0.889, compared with 0.778 for PPS. State-normalised and leave-Delhi-out errors were also computed. These results do not establish PPS as the best ranking method; the short history and three-month test window keep all findings exploratory.
+\end{abstract}
+\begin{IEEEkeywords}
+One Nation One Ration Card, inter-State portability, public distribution system, forecasting, machine learning, early warning, explainable analytics
+\end{IEEEkeywords}
+
+\section{Introduction}
+The One Nation One Ration Card (ONORC) system allows eligible National Food Security Act beneficiaries to lift entitled food grains from an ePoS-enabled Fair Price Shop outside their home State/UT. The Department of Food and Public Distribution (DFPD) states that inter-State portability is monitored through the Integrated Management of Public Distribution System (IM-PDS), which provides transaction reports and supports reconciliation across States/UTs \cite{dfpd}. This makes transaction activity potentially useful for planning, but it must be interpreted carefully: a transaction count is not a count of unique migrants, a direct measure of unmet food demand, or evidence of food shortage.
+
+The operational question studied here is whether past State/UT-level inter-State transaction counts can support a next-month forecast and help identify units with unusually high subsequent activity. The intended users are State/UT food-distribution administrators who may use a watchlist to prioritise monitoring, stock-position and buffer reviews, Fair Price Shop service-capacity and dealer-liquidity checks, and inter-State coordination. The framework is decision support only; it does not prescribe procurement or allocate benefits.
+
+This second-review implementation makes three contributions. First, it audits the coverage and reporting structure of an official State/UT-month table. Second, it compares a naive last-value baseline with linear and tree-based regression under chronological rolling-origin evaluation. Third, it tests whether the proposed PPS changes the identification of high-activity States/UTs relative to a forecast-only ranking.
+
+\section{Related Work and Data Sources}
+Tumbe and Jha document uneven inter-State portability, distinguish it from much larger intra-State activity, and discuss migration corridors, seasonality and stock management \cite{tumbe}. The Asian Development Bank study examines ONORC uptake, implementation and operability, including awareness, technology and supply-chain constraints \cite{adb}. These studies establish the policy context and operational relevance, while the present project tests a narrower forecasting and prioritisation question using published transaction counts.
+
+The OGD catalog lists the resource ``Inter-State Portability Transactions under ONORC Plan'' and describes its fields as State-wise data with \texttt{txn\_count} representing transaction count. At the audit date, the catalog showed the resource as API-enabled but displayed granularity as ``Others'' and did not provide a direct file URL, file size or reference URL in the public listing \cite{ogd}. DFPD describes IM-PDS as the monitoring channel for inter-State portability and notes a monthly reconciliation process for quantities issued under portability \cite{dfpd}.
+
+For an auditable monthly panel, this study uses Annexure-I of Rajya Sabha Unstarred Question 1507, answered on 15 December 2023. It reports State-wise monthly inter-State transactions for October 2022 through September 2023 across 36 States/UTs \cite{rs1507}. The table was transcribed into a raw CSV. Numeric values were retained; a dash and a blank cell were stored as separate missing-status categories rather than treated as zero. A second keyed extraction from the official table representation was compared cell by cell with the primary transcription: all 432 cells matched. The accompanying provenance register records the source PDF page, table row, month column, raw printed cell and source URL. This digital second-pass check does not replace a visual sign-off by a team member. The newer Lok Sabha reply 5416 provides State/UT annual inter-State totals for 2024 and 2025, but those annual observations were not combined with the monthly panel because the temporal granularity differs \cite{ls5416}. A March 2026 Rajya Sabha reply provides year-wise portability totals, but the reply does not establish that these totals are inter-State-only; they were therefore excluded from this inter-State panel \cite{rs2754}. A separate Lok Sabha annexure reports 32 national-level monthly inter-State totals from August 2019 to March 2022; these provide longer national context but cannot extend the State/UT model panel. A six-month gap from April to September 2022 remains between that series and the State/UT table, so the segments are kept separate and no interpolation is performed \cite{ls4505}.
+
+\section{Data Audit and Methodology}
+\subsection{Coverage and Panel Construction}
+The source table contains 36 units and 12 months (432 possible cells). It contains 297 numeric values (68.75\%), 115 dash-coded cells (26.62\%) and 20 blank cells (4.63\%). Thirteen units have all 12 monthly values, giving a balanced panel of 156 State/UT-month observations. The remaining 23 units were excluded from the model panel rather than filled by imputation. The complete units are Dadra and Nagar Haveli and Daman and Diu, Delhi, Goa, Gujarat, Haryana, Jammu and Kashmir, Jharkhand, Kerala, Madhya Pradesh, Odisha, Sikkim, Tamil Nadu and Uttarakhand.
+
+The balanced panel is highly concentrated. Delhi accounts for 77.6\% of the 13-unit panel total over the 12 months, followed by Haryana (13.8\%) and Gujarat (3.3\%). The five largest units account for 97.7\% of the balanced-panel total. These are shares within the selected 13-unit sample, not national shares across all 36 States/UTs (Table~\ref{tab:profile}).
+
+\begin{table}[t]
+\caption{TOP FIVE UNITS BY MEAN MONTHLY COUNT IN THE BALANCED PANEL}
+\label{tab:profile}
+\centering\scriptsize
+\begin{tabular}{lrr}
+\toprule
+State/UT & Mean/month & Panel share (\%)\\
+\midrule
+Delhi & 302,735 & 77.63\\
+Haryana & 53,653 & 13.76\\
+Gujarat & 12,999 & 3.33\\
+DNH and Daman and Diu & 5,852 & 1.50\\
+Uttarakhand & 5,694 & 1.46\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+As a transcription check, the sum of numeric State/UT values matches the published national monthly grand total for each of the 12 months. This reconciliation verifies arithmetic consistency, but it does not independently validate the meaning of every source dash or blank. Coverage changes sharply after March 2023: numeric State/UT cells fall from 31 in March to 20 in April, while the published total falls from 468,744 to 319,368 transactions (31.9\%). The source does not explain this change; it may reflect activity, reporting or both, so no cause is assigned. Fig.~\ref{fig:trend} and Fig.~\ref{fig:coverage} summarise these data properties.
+
+\begin{table}[t]
+\caption{AUDIT OF THE OFFICIAL MONTHLY STATE/UT TABLE}
+\label{tab:audit}
+\centering\small
+\begin{tabular}{lr}
+\toprule
+Audit item & Result\\
+\midrule
+States/UTs in source & 36\\
+Months covered & 12 (Oct. 2022--Sep. 2023)\\
+Expected State/UT-month cells & 432\\
+Numeric cells & 297 (68.75\%)\\
+Dash-coded cells & 115 (26.62\%)\\
+Blank cells & 20 (4.63\%)\\
+Complete State/UT series & 13 of 36\\
+Balanced panel & 156 observations\\
+Initial training examples & 78\\
+Validation forecasts & 26\\
+Test forecasts & 39\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/paper_national_trend.png}
+\caption{Published monthly inter-State transaction totals. The abrupt fall in April 2023 is not attributed to a specific cause.}
+\label{fig:trend}
+\end{figure}
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.88\columnwidth]{figures/paper_coverage_categories.png}
+\caption{Coverage across the 36 State/UT series.}
+\label{fig:coverage}
+\end{figure}
+
+\subsection{Features and Forecast Models}
+The target is the next-month observed inter-State transaction count, $y_{s,t+1}$, for State/UT $s$. Predictors are computed only from information available at forecast origin $t$: current log count, one-month log growth, rolling mean, rolling standard deviation and coefficient of variation over up to three observations, a time index, and State/UT identity. No seasonal feature was used because the panel contains only one annual cycle. Missing values were not imputed in the selected modelling panel; its 13 included State/UT series are complete.
+
+Three methods were compared. The naive baseline forecasts the latest observed count, $\hat y_{s,t+1}=y_{s,t}$. Linear regression uses standardised numeric predictors and one-hot State/UT indicators. The random forest uses 400 trees, maximum depth 4, minimum leaf size 3 and 0.8 maximum feature fraction. The two fitted regressors model $\log(1+y)$ and are transformed back to the count scale.
+
+\subsection{Chronological Evaluation}
+Random train/test shuffling was avoided. The initial training targets are November 2022--April 2023 (78 State-month examples). May and June 2023 are rolling-origin validation months (26 forecasts); the final test covers July--September 2023 (39 forecasts). At each origin, a model is fitted only on target observations earlier than the month being forecast. The model is selected using validation RMSE and then evaluated on the later test window. Performance is reported using mean absolute error (MAE), root mean squared error (RMSE) and weighted absolute percentage error (WAPE):
+\begin{equation}
+\mathrm{WAPE}=100\,\frac{\sum_i |y_i-\hat y_i|}{\sum_i |y_i|}.
+\end{equation}
+
+\subsection{Portability Pressure Score}
+A surge is defined as a State/UT's next-month count exceeding its own 75th percentile across the six initial training target months (November 2022--April 2023). This threshold is fixed before test evaluation. For each test month, the PPS is the equal-weight mean of within-month percentile ranks of (i) the selected-model forecast level $F$, (ii) recent log growth $G$, (iii) the coefficient of variation over the latest up-to-three observations $V$, and (iv) forecast deviation from the recent maximum $P=\hat y/\max(y_t,y_{t-1},y_{t-2})-1$:
+\begin{equation}
+\mathrm{PPS}_{s,t+1}=\tfrac{1}{4}\{r(F)+r(G)+r(V)+r(P)\}.
+\end{equation}
+Here, $r(\cdot)$ denotes the percentile rank among the 13 included units in the forecast month. Four decision-matched alternatives are evaluated alongside PPS, each selecting exactly three units per month: (1) forecast-only ranks the selected model's predicted count; (2) prior-exceedance ranks the number of the latest up-to-three observed months that exceeded the frozen State-specific threshold; (3) growth-only ranks one-month log growth; and (4) State-relative standardised forecast ranks the selected forecast's z-score against that State/UT's initial-training log-count mean and standard deviation. All component values use only information available at each forecast origin. Top-three precision, recall, hit rate and Spearman rank correlation with actual next-month counts are averaged across the three test months; the selected units and outcomes are also reported month by month. A separate binary surge classifier is not fitted because the short series does not support a stable classification exercise; surge labels are used only to evaluate the ranking layer. SHAP is not reported: the validation-selected predictor is a naive last-value rule, not a fitted feature-based model. The four PPS components are shown explicitly, and SHAP is reserved for future work if a learned model is retained.
+
+\section{Results}
+\subsection{Forecast Performance}
+The naive last-value model had the lowest validation RMSE (4,007), compared with 10,005 for random forest and 23,745 for linear regression. It was therefore selected for the PPS forecast-level component. The same baseline also had the lowest test error. On 39 rolling-origin test forecasts, its MAE was 5,254, RMSE was 19,030 and WAPE was 15.16\%. Random forest and linear regression had higher errors (Table~\ref{tab:models}). Thus, in this limited panel, the more complex models did not improve on carrying the latest observation forward.
+
+\begin{table}[t]
+\caption{ROLLING-ORIGIN MODEL PERFORMANCE}
+\label{tab:models}
+\centering\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{lrrrr}
+\toprule
+Model & Val. RMSE & Test MAE & Test RMSE & WAPE (\%)\\
+\midrule
+Naive & 4,006.75 & 5,254.21 & 19,030.03 & 15.16\\
+Random forest & 10,005.11 & 8,573.11 & 27,515.99 & 24.74\\
+Linear reg. & 23,745.01 & 11,857.17 & 37,980.85 & 34.21\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.92\columnwidth]{figures/paper_test_mae.png}
+\caption{Test MAE for the three forecasting methods.}
+\label{fig:mae}
+\end{figure}
+
+\subsection{PPS Back-test}
+There were four threshold-defined surge States/UTs in each of the three test months. The five ranking methods were evaluated with the same top-three budget (Table~\ref{tab:rankfive}). Prior-exceedance and State-relative standardised forecast each achieved mean precision@3 of 0.889 and recall@3 of 0.667. PPS achieved precision@3 of 0.778 and recall@3 of 0.583, while growth-only achieved 0.667 and 0.500. Forecast-only had the lowest surge precision (0.333) but the strongest Spearman correlation with actual count ranking (0.973). PPS's Spearman correlation was 0.525; the two methods with the highest surge precision had much lower correlations (0.191 and 0.015). Thus, PPS did not outperform all simpler decision-matched alternatives. Table~\ref{tab:picks} lists the actual top-three selections and marks units that crossed their training-defined threshold. The evidence is exploratory because there are only three test months and four positive cases per month.
+
+\begin{table}[t]
+\caption{MEAN TOP-THREE METRICS OVER THREE TEST MONTHS}
+\label{tab:rankfive}
+\centering\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{lrrrr}
+\toprule
+Ranking & Prec. & Recall & Hit & Spearman\\
+\midrule
+Forecast-only & 0.333 & 0.250 & 0.667 & 0.973\\
+Prior-exceedance & 0.889 & 0.667 & 1.000 & 0.191\\
+Growth-only & 0.667 & 0.500 & 1.000 & 0.245\\
+State-relative z & 0.889 & 0.667 & 1.000 & 0.015\\
+PPS & 0.778 & 0.583 & 1.000 & 0.525\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+In Table~\ref{tab:picks}, J\&K denotes Jammu and Kashmir, and DNH--DD denotes Dadra and Nagar Haveli and Daman and Diu. An asterisk marks an observed next-month count above the State/UT-specific training threshold.
+
+\begin{table*}[t]
+\caption{TOP-THREE STATE/UT SELECTIONS BY TEST MONTH (\textsuperscript{*} DENOTES AN OBSERVED SURGE)}
+\label{tab:picks}
+\centering\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lccccc}
+\toprule
+Month & Forecast-only & Prior-exceedance & Growth-only & State-relative & PPS\\
+\midrule
+Jul. 2023 & Delhi, Haryana, Gujarat & J\&K\textsuperscript{*}, Uttarakhand\textsuperscript{*}, DNH--DD & Goa, MP\textsuperscript{*}, J\&K\textsuperscript{*} & J\&K\textsuperscript{*}, Uttarakhand\textsuperscript{*}, Odisha\textsuperscript{*} & J\&K\textsuperscript{*}, Uttarakhand\textsuperscript{*}, Haryana\\
+Aug. 2023 & Delhi\textsuperscript{*}, Haryana, J\&K\textsuperscript{*} & J\&K\textsuperscript{*}, Uttarakhand\textsuperscript{*}, MP\textsuperscript{*} & J\&K\textsuperscript{*}, MP\textsuperscript{*}, Kerala & J\&K\textsuperscript{*}, Uttarakhand\textsuperscript{*}, Odisha & J\&K\textsuperscript{*}, Delhi\textsuperscript{*}, MP\textsuperscript{*}\\
+Sep. 2023 & Delhi\textsuperscript{*}, Haryana, Gujarat & J\&K\textsuperscript{*}, Uttarakhand\textsuperscript{*}, MP\textsuperscript{*} & MP\textsuperscript{*}, Kerala, Delhi\textsuperscript{*} & J\&K\textsuperscript{*}, Uttarakhand\textsuperscript{*}, MP\textsuperscript{*} & Delhi\textsuperscript{*}, MP\textsuperscript{*}, Kerala\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/final_five_ranking_precision.png}
+\caption{Top-three surge precision by ranking method and test month.}
+\label{fig:ppsfig}
+\end{figure}
+
+\subsection{State-Normalised and Leave-Delhi-Out Errors}
+Pooled count-scale error is dominated by high-volume units. We therefore divided each State/UT's test MAE by its mean initial-training target count and averaged the resulting percentages across States/UTs. The naive model's macro State-normalised MAE was 40.91\% on the 13-unit panel, compared with 41.58\% for random forest and 49.82\% for linear regression. In a separate re-fit excluding Delhi, validation RMSE selected random forest (1,243) over the naive baseline (1,307), but test MAE was lower for the naive model (1,026) than for random forest (1,367) or linear regression (1,672). Macro State-normalised MAE in the leave-Delhi-out test was 42.40\% for random forest, 42.77\% for naive and 49.14\% for linear regression (Table~\ref{tab:robust}). The small difference between the first two is not decisive given the short evaluation window. Removing Delhi reduces scale dominance but does not produce a stable machine-learning advantage.
+
+\begin{table}[t]
+\caption{TEST ERROR WITH AND WITHOUT DELHI}
+\label{tab:robust}
+\centering\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{llrr}
+\toprule
+Panel & Model & MAE & Macro norm. MAE (\%)\\
+\midrule
+13 States & Naive & 5,254 & 40.91\\
+13 States & Random forest & 8,573 & 41.58\\
+13 States & Linear regression & 11,857 & 49.82\\
+No Delhi & Naive & 1,026 & 42.77\\
+No Delhi & Random forest & 1,367 & 42.40\\
+No Delhi & Linear regression & 1,672 & 49.14\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Discussion, Business Implications and Limitations}
+The naive model's lower error indicates that the short, complete-case panel does not yet justify a more complex forecasting model. The PPS addresses a different decision objective: identifying a shortlist of units likely to exceed a historical, State-specific threshold. Forecast-only ranking orders raw counts across States/UTs and therefore favours high-volume units, whereas the PPS can elevate a smaller unit when its recent growth, volatility and movement relative to its own recent peak are high. It improved on forecast-only ranking for surge capture, but prior-exceedance and State-relative standardised forecast both achieved higher mean precision@3 (0.889). The State-relative method's very low Spearman correlation (0.015) shows that the surge objective conflicts with overall volume ordering; prior-exceedance has the same precision with a higher correlation (0.191). PPS sits between these alternatives (precision 0.778; Spearman 0.525) and is therefore not the strongest method on the tested surge metric. Its value as a composite score is not established by this sample.
+
+For administrators, the current output is best treated as a research watchlist for closer review, not a trigger for automatic stock transfers or procurement. If validated on a longer series, such a watchlist could support stock-buffer planning and FPS dealer-liquidity checks. The present State/UT aggregates do not identify origin-destination corridors, and a single 12-month cycle is insufficient for seasonal migrant-corridor analysis. The 13 included States/UTs cover only a subset of the country, and the 39 test predictions represent the same units repeated over three months rather than 39 independent units. Delhi accounts for about 79.5\% of the observed test-period counts and 82.0\% of the naive model's absolute test error, so pooled count-scale error is strongly influenced by one high-volume unit. State-normalised and leave-Delhi-out comparisons reduce this scale dominance but remain imprecise because each included State/UT contributes only three test observations. A threshold based on six training observations per State/UT is itself uncertain. The source contains only 12 months, so it cannot support annual seasonality estimation. A sharp coverage and total-count change around April 2023 also raises a reporting-break concern that the source does not explain. Dash and blank cells may not be missing at random; complete-case modelling may therefore bias the sample toward States/UTs with more consistent reporting. The latest State/UT figures located for 2024--2025 are annual, not monthly, and cannot simply extend this monthly model without a separate design \cite{ls5416}. Finally, these transaction counts do not identify individual migration, unmet demand, causal drivers or service shortfalls.
+
+\section{Reproducibility and AI Use}
+The accompanying project archive includes the transcribed raw table, cleaned panel, 13-unit balanced panel, audit tables, rolling-origin predictions, metric tables, figures and Python scripts. Running \texttt{python src/build\_official\_panel.py} rebuilds the panel and checks that each monthly State/UT sum matches the published grand total. Running \texttt{python src/run\_models.py} rebuilds the V2 forecast results; \texttt{python src/run\_final\_robustness.py} runs five ranking methods, month-level top-three selections, State-normalised errors and the leave-Delhi-out experiment; \texttt{python src/verify\_transcription.py} rebuilds the cell-level second-pass comparison; and \texttt{python src/build\_final\_provenance\_and\_figures.py} rebuilds the provenance register and final robustness figures. \texttt{python src/test\_final\_pipeline.py} checks core counts, reconciliations, ranking outputs and Delhi exclusion. Exact package versions and execution instructions are recorded in the project README. The project is prepared locally; the team must create/publish the public GitHub repository, test it while signed out and insert the actual URL before treating the repository requirement as complete.
+
+ChatGPT was used to support project planning, discovery of public source documents, drafting and debugging of analysis code, execution of the analytical scripts, and editing of the report. The team remains responsible for independently checking the source transcription, code, computed results, citations and interpretations, and for ensuring that the final text and code comply with the course's stated 20\% AI-content limit. No detector-based percentage is claimed in this report.
+
+\section{Conclusion}
+This second-review implementation demonstrates a reproducible first test of ONORC-PULSE using an official State/UT-month table. The audit found substantial missingness and only 13 complete series. On this restricted panel, the naive last-value baseline outperformed linear regression and random forest under rolling-origin evaluation. PPS improved on forecast-only ranking for surge capture but did not beat prior-exceedance or State-relative standardised forecast at the same top-three budget. The leave-Delhi-out analysis did not establish a stable advantage for a complex model. These findings support retaining PPS as an exploratory comparator rather than claiming it as a validated best method, while obtaining a longer, consistently reported monthly series before making stronger claims. The immediate next step is to seek a machine-readable, time-consistent State/UT feed and repeat the rolling-origin analysis over a longer period.
+
+\balance
+\begin{thebibliography}{00}
+\bibitem{dfpd} Department of Food and Public Distribution, Government of India, ``Frequently Asked Questions: One Nation One Ration Card.'' [Online]. Available: \url{https://dfpd.gov.in/faqs/en}
+\bibitem{tumbe} C. Tumbe and R. K. Jha, ``One Nation, One Ration, Limited Interstate Traction: Migration and PDS Portability in India,'' \emph{Urbanisation}, vol. 9, no. 1, pp. 87--103, 2024, doi: 10.1177/24557471241237098.
+\bibitem{adb} K. Gupta, P. Soni, K. Rautela, and K. Srinivas, ``Uptake, Implementation, Portability, and Operability of the One Nation One Ration Card: A Study,'' Asian Development Bank Briefs, Nov. 2023, doi: 10.22617/BRF230495-2.
+\bibitem{ogd} Government of India, Open Government Data (OGD) Platform, ``One Nation One Ration Card (ONORC) Plan,'' resource: ``Inter-State Portability Transactions under ONORC Plan,'' updated Oct. 15, 2026. [Online]. Available: \url{https://data.gov.in/catalog/one-nation-one-ration-card-onorc-plan}
+\bibitem{rs1507} Government of India, Rajya Sabha, Unstarred Question No. 1507, ``Beneficiaries under Migrant Workers and ONORC,'' answered Dec. 15, 2023, Annexure-I. [Online]. Available: \url{https://sansad.in/getFile/annex/262/AU1507.pdf?source=pqars}
+\bibitem{ls5416} Government of India, Lok Sabha, Unstarred Question No. 5416, ``One Nation One Ration Card,'' answered Mar. 25, 2026, Annexure-II. [Online]. Available: \url{https://sansad.in/getFile/loksabhaquestions/annex/187/AU5416_pc5RPt.pdf?source=pqals}
+\bibitem{rs2754} Government of India, Rajya Sabha, Unstarred Question No. 2754, ``Portability of Ration Entitlement for Migrant Workers,'' answered Mar. 17, 2026. The Annexure reports year-wise portability totals; it is not treated as an inter-State-only monthly series. [Online]. Available: \url{https://sansad.in/getFile/annex/270/AU2754_TP6p9R.pdf?source=pqars}
+\bibitem{ls4505} Government of India, Lok Sabha, Unstarred Question No. 4505, ``One Nation One Ration Card, answered Mar. 30, 2022, Annexure-III. The annexure reports national monthly inter-State totals for Aug. 2019--Mar. 2022; Mar. 2022 is partial through Mar. 24. [Online]. Available: \url{https://sansad.in/getFile/loksabhaquestions/annex/178/AU4505.pdf?source=pqals}
+\end{thebibliography}
+\end{document}
