@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite the ONORC-PULSE Team 29 project and the official Government of India sources listed in the README and paper."
+title: "ONORC-PULSE: An Explainable Machine Learning Early-Warning Framework for Forecasting Inter-State Ration Portability Activity in India"
+authors:
+  - family-names: Raj
+    given-names: Kshitij
+  - family-names: P H
+    given-names: Preethi
+  - family-names: Reddy
+    given-names: Rohith
+version: 1.0.0
+date-released: 2026-12-04
